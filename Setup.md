@@ -15,7 +15,7 @@ Follow the instructions on how to set up bluetooth tethering: https://pwnagotchi
 # Step 3 – Install App on your iPhone
 1. Make sure you have at least iOS 13.0 installed.
 2. Install TestFlight: https://apps.apple.com/us/app/testflight/id899247664
-3. Open this url on your iPhone. You should be forwarded to TestFlight.
+3. Open this url on your iPhone. You should be forwarded to TestFlight. https://testflight.apple.com/join/r1bhpyDU
 4. Accept the invitation and download the app.
 
 # Step 4 – App Settings
